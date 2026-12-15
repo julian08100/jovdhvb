@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uitschrijven · Vox Libera · JOVD Hart van Brabant</title>
+<meta name="robots" content="noindex"><meta name="color-scheme" content="light only">
+<link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+@font-face{font-family:'DM Serif Display';src:url(/nieuwsbrief/fonts/dmserif.woff2) format('woff2');font-display:swap}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#002c77;font:16px/1.6 'Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;color:#1f2f45;display:flex;align-items:center;justify-content:center;padding:24px}
+.kaart{background:#ecf7ff;border-radius:22px;max-width:520px;width:100%;padding:34px 30px;text-align:center}
+img{width:58px;height:auto}.k{margin:12px 0 4px;font-weight:700;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#ff0a80}
+h1{margin:0 0 12px;font:400 40px/1.1 'DM Serif Display',Georgia,'Times New Roman',serif;color:#002c77}p{margin:0 0 16px}
+label{display:block;text-align:left;font-weight:700;font-size:14px;margin:0 0 6px;color:#002c77}
+input{width:100%;font:inherit;padding:12px 14px;border:2px solid #b9d3ee;border-radius:12px;background:#fff}
+input:focus{outline:3px solid #ff0a80;outline-offset:1px}
+button{margin-top:14px;width:100%;font:700 16px/1 'Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;padding:15px;border:0;border-radius:999px;background:#002c77;color:#fff;cursor:pointer}
+button:hover{background:#0a3d91}.klein{font-size:13px;color:#36516b;margin-top:18px}a{color:#002c77}
+#status{font-size:14px;margin-top:12px}
+</style></head><body>
+<main class="kaart">
+<img src="/nieuwsbrief/img/leeuw.png" alt="JOVD-leeuw">
+<p class="k">JOVD Hart van Brabant</p>
+<h1>Uitschrijven</h1>
+<p>Wil je Vox Libera niet meer ontvangen? Vul je e-mailadres in. Je mailapp opent met een bericht aan de secretaris; verstuur het en we halen je zo snel mogelijk van de lijst.</p>
+<form id="f" novalidate>
+<label for="e">E-mailadres waarop je de nieuwsbrief krijgt</label>
+<input id="e" name="e" type="email" inputmode="email" autocomplete="email" required maxlength="254" placeholder="jij@voorbeeld.nl">
+<button type="submit">Schrijf me uit</button>
+<p id="status" role="status" aria-live="polite"></p>
+</form>
+<p class="klein">Lukt het zo niet? Mail dan zelf naar <a href="mailto:secretaris@jovdhartvanbrabant.nl?subject=Uitschrijven%20Vox%20Libera">secretaris@jovdhartvanbrabant.nl</a> met als onderwerp “Uitschrijven Vox Libera”.</p>
+<p class="klein"><a href="/">jovdhvb.nl</a></p>
+</main>
+<script>
+'use strict';
+const f=document.getElementById('f'),e=document.getElementById('e'),st=document.getElementById('status');
+e.addEventListener('input',()=>e.setCustomValidity(''));
+f.addEventListener('submit',ev=>{
+  ev.preventDefault();
+  const v=e.value.trim();
+  e.setCustomValidity(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)?'':'Vul een geldig e-mailadres in.');
+  if(!f.reportValidity())return;
+  const body=['Beste secretaris,','','Ik wil graag geen Vox Libera (de nieuwsbrief van JOVD Hart van Brabant) meer ontvangen.','','E-mailadres: '+v,'','Met vriendelijke groet'].join('\r\n');
+  const url='mailto:secretaris@jovdhartvanbrabant.nl?subject='+encodeURIComponent('Uitschrijven Vox Libera')+'&body='+encodeURIComponent(body);
+  st.replaceChildren(document.createTextNode('Mailapp niet geopend? '));
+  const a=document.createElement('a');a.href=url;a.textContent='Open je e-mail opnieuw';st.appendChild(a);
+  location.href=url;
+});
+</script>
+</body></html>
