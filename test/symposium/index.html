@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lustrumsymposium · JOVD Hart van Brabant</title>
+<meta name="description" content="Lustrumsymposium. 55 jaar JOVD Hart van Brabant: toen, nu en straks. Vrijdag 19 februari 2027, 19.30 uur. Meld je aan.">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0073cf">
+<meta property="og:type" content="website"><meta property="og:title" content="Lustrumsymposium · Vrijdag 19 februari 2027">
+<meta property="og:description" content="55 jaar JOVD Hart van Brabant: toen, nu en straks. Meld je aan bij JOVD Hart van Brabant."><meta property="og:image" content="https://jovdhvb.nl/og.jpg">
+<link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../stijl.css">
+</head>
+<body>
+<header class="w kop">
+  <a href="../"><img src="../logo.svg" alt="JOVD Hart van Brabant, alle aanmeldingen"></a>
+  <a href="../">Alle aanmeldingen</a>
+</header>
+<main class="w">
+  <section class="sym">
+    <div>
+      <h1>Lustrumsymposium</h1>
+      <p class="onder">55 jaar JOVD Hart van Brabant: toen, nu en straks</p>
+      <dl class="geg"><dt>Datum</dt><dd>Vrijdag 19 februari 2027</dd><dt>Aanvang</dt><dd>19.30 uur</dd><dt>Locatie</dt><dd>Volgt nog</dd><dt>Sprekers</dt><dd>Volgen nog</dd></dl>
+      <a class="knop" href="#aanmelden">Aanmelden</a>
+    </div>
+    <img src="bestuur.jpg" width="1400" height="1400" alt="Het bestuur van JOVD Hart van Brabant">
+  </section>
+  <section class="twee">
+    <div class="tekst">
+      <h2>De avond</h2>
+      <p>In 2027 bestaat onze afdeling 55 jaar. Met het symposium openen we het lustrumjaar.</p>
+      <p>JOVD’ers van verschillende generaties blikken terug op gebeurtenissen, verhalen en lessen uit onze geschiedenis. Daarna gaat het over de afdeling van nu en onze plannen voor de komende jaren.</p>
+      <p>Na afloop is er een borrel. Een goed moment om oude bekenden weer te zien.</p>
+      <p>Leden, oud-leden, donateurs en sympathisanten zijn welkom.</p>
+    </div>
+    <div class="form" id="aanmelden">
+      <form id="f" novalidate>
+        <h2>Aanmelden</h2>
+        <p>Na het invullen opent je mailprogramma met je aanmelding. Verstuur die mail, dan sta je op de lijst.</p>
+        <div class="naast"><div class="veld" data-moet><label for="voornaam">Voornaam</label><input id="voornaam" type="text" autocomplete="given-name" data-label="Voornaam" aria-describedby="voornaam-f" required><div class="fout" id="voornaam-f">Vul je voornaam in.</div></div><div class="veld" data-moet><label for="achternaam">Achternaam</label><input id="achternaam" type="text" autocomplete="family-name" data-label="Achternaam" aria-describedby="achternaam-f" required><div class="fout" id="achternaam-f">Vul je achternaam in.</div></div></div><div class="veld" data-moet><label for="mail">E-mailadres</label><input id="mail" type="email" autocomplete="email" data-label="E-mail" aria-describedby="mail-f" required><div class="fout" id="mail-f">Vul een geldig e-mailadres in.</div></div><fieldset class="veld" data-moet data-label="Ik ben"><legend>Ik ben</legend><label class="keuze"><input type="radio" name="wie" value="lid" required aria-describedby="wie-f">Lid</label><label class="keuze"><input type="radio" name="wie" value="oud-lid" required aria-describedby="wie-f">Oud-lid</label><label class="keuze"><input type="radio" name="wie" value="donateur" required aria-describedby="wie-f">Donateur</label><label class="keuze"><input type="radio" name="wie" value="sympathisant" required aria-describedby="wie-f">Sympathisant</label><div class="fout" id="wie-f">Maak een keuze.</div></fieldset><fieldset class="veld" data-moet data-label="Borrel"><legend>Blijf je voor de borrel?</legend><label class="keuze"><input type="radio" name="borrel" value="ja" required aria-describedby="borrel-f">Ja</label><label class="keuze"><input type="radio" name="borrel" value="nee" required aria-describedby="borrel-f">Nee</label><div class="fout" id="borrel-f">Maak een keuze.</div></fieldset>
+        <div class="veld" data-moet><label class="keuze"><input type="checkbox" id="privacy" required aria-describedby="privacy-f">JOVD Hart van Brabant mag mijn gegevens voor deze avond gebruiken.</label><div class="fout" id="privacy-f">Zonder akkoord kunnen we je niet aanmelden.</div></div>
+        <button class="knop" type="submit">Aanmelden</button>
+        <p class="klein">Na de avond verwijderen we je gegevens. Wil je ze eerder inzien of laten verwijderen, mail dan de secretaris. Deze pagina slaat niets op en gebruikt geen cookies.</p>
+      </form>
+      <div id="klaar" hidden tabindex="-1">
+        <h2>Nog één stap</h2>
+        <p>Je aanmelding staat klaar in je mailprogramma. Verstuur de mail, dan sta je op de lijst. De secretaris stuurt je een bevestiging.</p>
+        <button class="knop" type="button" id="ics">Zet in mijn agenda</button>
+        <button class="knop stil" type="button" id="toon" style="margin-top:10px">Mijn mailprogramma ging niet open</button>
+        <div id="kopie" hidden><p class="klein">Stuur deze tekst zelf naar secretaris@jovdhartvanbrabant.nl.</p><textarea id="tekst" readonly aria-label="Tekst van je aanmelding"></textarea><button class="knop stil" type="button" id="kopieer" style="margin-top:8px">Kopieer tekst</button></div>
+        <p class="klein"><a href="#aanmelden" id="terug">Gegevens aanpassen</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="voet"><div class="w">
+  <span>Vragen? <a href="mailto:secretaris@jovdhartvanbrabant.nl">secretaris@jovdhartvanbrabant.nl</a></span>
+  <a href="https://jovd.nl/afdelingen/hart_van_brabant/lustrum/">Meer over het lustrum op jovd.nl</a>
+</div></footer>
+<script>window.AVOND={"uid": "lustrumsymposium-20270219", "titel": "Lustrumsymposium JOVD Hart van Brabant", "start": "2027-02-19T19:30:00+01:00", "eind": "2027-02-19T23:00:00+01:00", "plek": "Volgt nog", "onderwerp": "Aanmelding lustrumsymposium", "intro": "Hoi! Ik meld me aan voor het lustrumsymposium op vrijdag 19 februari 2027 (19:30)."}</script>
+<script src="../aanmelden.js"></script>
+</body>
+</html>
